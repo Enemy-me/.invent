@@ -1,5 +1,59 @@
 
+@use "abstracts" as *;
+
 body{
   font-synthesis: none;
+  scroll-behavior: smooth;
+
+  font-family: var(--font_family-primary);
+  font-weight: var(--font_weight-primary);
+
+  @include fluid-text(18px, 16px, 1920px, 1440px);
+
+  background-color: var(--color-bg-light);
+  color: var(--color-primary-light);
+
+  border: var(--border-light);
+}
+
+
+h1,h2,h3,h4,h5{
+  font-family: var(--font_family-secondary);
+  font-weight: var(--font_weight-secondary);
+
+  color: var(--color-secondary-light);
+}
+
+h2{
+  @include fluid-text(32px, 28px, 1920px, 1440px);
+}
+
+h3{
+  @include fluid-text(28px, 25px, 1920px, 1440px);
+}
+
+
+a,button{
+  @include reset-button();
+  @include reset-link();
+
+  color: var(--color-accent-light)
+}
+
+
+body[data-dark-theme]
+{
+
+  background-color: var(--color-bg-dark);
+  color: var(--color-primary-dark);
+  border: var(--border-dark);
+
+  h1,h2,h3,h4,h5{
+    color: var(--color-secondary-dark);
+  }
+
+  a,button{
+    color: var(--color-accent-dark)
+  }
 
 }

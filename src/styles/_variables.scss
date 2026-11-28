@@ -1,0 +1,43 @@
+
+@use "abstracts" as *;
+
+:root{
+
+   // Анимации
+
+     --transition-duration: 0.2s;
+
+   // Шрифты + Жирность 
+
+     --font_family-primary: "PlusJakartaSans",sans-serif;
+     --font_family-secondary: "BitcountSingle",sans-serif;
+
+     --font_weight-primary: 200;
+     --font_weight-secondary: 200;
+
+   // Цвета - Светлая Тема
+
+     --color-bg-light: #F1EFF9;
+     --color-bg-dark: #111116;
+
+   // Текст + Заголовки + Акцент
+
+     --color-primary-light: #181622;
+     --color-secondary-light: #5036B8;
+     --color-accent-light: #315EC9;
+
+   // Тёмная Тема
+
+     --color-primary-dark: #FFFFFF;
+     --color-secondary-dark: #B8A7FF;
+     --color-accent-dark: #8CB8FF;
+
+   // Отступы и border (Обводка)
+
+    --border-radius: 45px;
+
+    --border-light: 1px solid var(--color-accent-light);
+    --border-dark: 1px solid var(--color-accent-dark);
+
+
+}
