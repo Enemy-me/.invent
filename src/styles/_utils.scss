@@ -1,1 +1,41 @@
 
+// База
+
+.container{
+
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px  !important;
+  height: 1px  !important;
+  margin: -1px  !important;
+  border: 0  !important;
+  padding: 0  !important;
+  white-space: nowrap  !important;
+  clip-path: inset(100%)  !important;
+  clip: rect(0 0 0 0)  !important;
+  overflow: hidden  !important;
+}
+
+
+// Анимации
+
+@mixin hover {
+
+  @media (hover: hover) and (pointer: fine) {
+    &:is(:hover, :focus-visible) {
+      @content;
+    }
+  }
+
+  &:is(:active, :focus-visible) {
+    @content;
+  }
+
+  &:active {
+    transition-duration: 0s;
+  }
+}
+
+// Позиционирование
